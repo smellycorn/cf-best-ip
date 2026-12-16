@@ -1,5 +1,5 @@
 window_days=15
-updated=2026-12-16T18:19:20.160324+08:00
+updated=2026-12-17T00:56:40.688803+08:00
 qualification_threshold=4
 
 滚动15天稳定排名：
